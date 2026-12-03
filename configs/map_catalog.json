@@ -17,10 +17,10 @@
               "source_root": "assets/maps/a_bringer_of_doom/nightmare/clean"
             },
             {
-              "id": "展十速刷路线",
-              "name": "展十速刷路线",
+              "id": "展十速刷路线图",
+              "name": "展十速刷路线图",
               "kind": "route",
-              "source_root": "assets/maps/a_bringer_of_doom/nightmare/clean-with-route/展十速刷路线"
+              "source_root": "assets/maps/a_bringer_of_doom/nightmare/clean-with-route/展十速刷路线图"
             }
           ],
           "asset_contract": "aligned_floor_images",
@@ -31,7 +31,7 @@
             "b1"
           ],
           "template_versions": [
-            "展十速刷路线",
+            "展十速刷路线图",
             "clean"
           ],
           "layout_floors": {
@@ -175,7 +175,7 @@
             "1st"
           ],
           "template_versions": [
-            "展十全图路线",
+            "展十全图路线图",
             "clean"
           ],
           "clean_root": "assets/maps/a_bringer_of_doom/hard/clean",
@@ -187,10 +187,10 @@
               "source_root": "assets/maps/a_bringer_of_doom/hard/clean"
             },
             {
-              "id": "展十全图路线",
-              "name": "展十全图路线",
+              "id": "展十全图路线图",
+              "name": "展十全图路线图",
               "kind": "route",
-              "source_root": "assets/maps/a_bringer_of_doom/hard/clean-with-route/展十全图路线"
+              "source_root": "assets/maps/a_bringer_of_doom/hard/clean-with-route/展十全图路线图"
             }
           ],
           "asset_contract": "aligned_floor_images",
@@ -332,14 +332,14 @@
               "source_root": "assets/maps/a_bringer_of_doom/normal/clean"
             },
             {
-              "id": "展十全图路线",
-              "name": "展十全图路线",
+              "id": "展十全图路线图",
+              "name": "展十全图路线图",
               "kind": "route",
-              "source_root": "assets/maps/a_bringer_of_doom/normal/clean-with-route/展十全图路线"
+              "source_root": "assets/maps/a_bringer_of_doom/normal/clean-with-route/展十全图路线图"
             }
           ],
           "template_versions": [
-            "展十全图路线",
+            "展十全图路线图",
             "clean"
           ],
           "layout_floors": {
@@ -438,14 +438,14 @@
               "source_root": "assets/maps/a_bringer_of_doom/novice/clean"
             },
             {
-              "id": "展十全图路线",
-              "name": "展十全图路线",
+              "id": "展十全图路线图",
+              "name": "展十全图路线图",
               "kind": "route",
-              "source_root": "assets/maps/a_bringer_of_doom/novice/clean-with-route/展十全图路线"
+              "source_root": "assets/maps/a_bringer_of_doom/novice/clean-with-route/展十全图路线图"
             }
           ],
           "template_versions": [
-            "展十全图路线",
+            "展十全图路线图",
             "clean"
           ],
           "layout_floors": {
@@ -472,14 +472,14 @@
               "source_root": "assets/maps/a_bringer_of_doom/easy/clean"
             },
             {
-              "id": "展十全图路线",
-              "name": "展十全图路线",
+              "id": "展十全图路线图",
+              "name": "展十全图路线图",
               "kind": "route",
-              "source_root": "assets/maps/a_bringer_of_doom/easy/clean-with-route/展十全图路线"
+              "source_root": "assets/maps/a_bringer_of_doom/easy/clean-with-route/展十全图路线图"
             }
           ],
           "template_versions": [
-            "展十全图路线",
+            "展十全图路线图",
             "clean"
           ],
           "layout_floors": {
@@ -618,12 +618,6 @@
               "b3",
               "b4"
             ],
-            "layout_09": [
-              "b1",
-              "b2",
-              "b3",
-              "b4"
-            ],
             "layout_10": [
               "b1",
               "b2",
@@ -648,13 +642,67 @@
               "b3",
               "b4"
             ],
-            "layout_14": [
+            "layout_15": [
               "b1",
               "b2",
               "b3",
               "b4"
             ],
-            "layout_15": [
+            "layout_16": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_17": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_18": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_19": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_20": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_21": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_22": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_23": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_24": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_25": [
               "b1",
               "b2",
               "b3",
@@ -711,18 +759,6 @@
               "b4"
             ],
             "layout_05": [
-              "b1",
-              "b2",
-              "b3",
-              "b4"
-            ],
-            "layout_06": [
-              "b1",
-              "b2",
-              "b3",
-              "b4"
-            ],
-            "layout_07": [
               "b1",
               "b2",
               "b3",
@@ -797,14 +833,14 @@
               "name": "原版干净底图"
             },
             {
-              "id": "小宸全图路线",
-              "name": "小宸全图路线",
+              "id": "小宸全图路线图",
+              "name": "小宸全图路线图",
               "kind": "route",
-              "source_root": "assets/maps/phosphorescence_disease/nightmare/clean-with-route/小宸全图路线"
+              "source_root": "assets/maps/phosphorescence_disease/nightmare/clean-with-route/小宸全图路线图"
             }
           ],
           "template_versions": [
-            "小宸全图路线",
+            "小宸全图路线图",
             "clean"
           ],
           "layout_floors": {
@@ -893,6 +929,36 @@
               "b4"
             ],
             "layout_15": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_16": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_17": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_18": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_19": [
+              "b1",
+              "b2",
+              "b3",
+              "b4"
+            ],
+            "layout_20": [
               "b1",
               "b2",
               "b3",

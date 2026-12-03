@@ -8,7 +8,7 @@
 - 新资产采用 `aligned_floor_images`：每个地图／难度设置默认 `minimum_scale`，特殊布局由 `layout_minimum_scales` 覆盖，以游戏最小缩放为基准；后续配准可按同一会话已跟踪的滚轮倍率换算单一尺度。同一布局全部楼层及版本共用有效基准尺度，识别与首次配准一致。支持 3rd、2nd、1st、b1～b4；只接入实际提供的楼层，不补空图。每个楼层独立 PNG；layout_floors 可声明逐布局实际楼层，floors 为难度楼层并集，未声明 layout_floors 的旧配置沿用统一 floors；对应干净底图与完整路线图画布、地图位置、裁剪完全一致。
 - 干净底图用于识别和固定尺度平移配准；路线图只用于显示。GUI 同帧读取竖排楼层 UI，只配准可信选中层；未知或未提供楼层明确失败，不猜其他层。离线无楼层 UI 时比较已声明楼层。坐标为 single_floor_source_image，保留双向矩阵。匹配分数不是概率，保留人工确认与核对提示。
 - `configs/map_catalog.json` schema_version 2 声明地图、难度、楼层、动态路线版本和 asset_status；configs/scale_config.json 按 maps／地图／难度唯一声明 minimum_scale 和 layout_minimum_scales。pending 素材校验通过后自动启用；pending 允许运行版本、楼层为空且没有 clean_root，不生成 clean 占位。空地图目录配置有效，界面禁用识别／配准。ready 必须有真实楼层和有效尺度；路线可选，只有 clean 时 asset_versions／template_versions 仅含 clean，允许识别、配准与参考图。
-- 《厄运之女》novice、easy、normal、hard 和 nightmare 均已接入，minimum_scale 均为 1.5；布局数量、实际楼层及路线版本以启动校验后的配置为准。layout_floors 声明每个布局的实际楼层，floors 是难度内的并集，不要求单层布局补二楼。《磷光症》目录为 phosphorescence_disease，当前接入普通、困难和噩梦，均使用 b1、b2、b3、b4 及默认尺度 1.5；普通和困难仅底图，噩梦的「小宸全图路线」覆盖 layout_01～layout_15。本次资源包不包含其旧简单难度，实际清单以启动校验后的配置为准；实际游戏识别与对齐仍需对应地图验收。正式素材放 assets/maps/，merged 预览不参与发布。
+- 《厄运之女》novice、easy、normal、hard 和 nightmare 均已接入，minimum_scale 均为 1.5；布局数量、实际楼层及路线版本以启动校验后的配置为准。layout_floors 声明每个布局的实际楼层，floors 是难度内的并集，不要求单层布局补二楼。《磷光症》目录为 phosphorescence_disease，当前接入普通、困难和噩梦，均使用 b1、b2、b3、b4 及默认尺度 1.5；普通和困难仅底图，噩梦的「小宸全图路线图」覆盖 layout_01～layout_20。本次资源包不包含其旧简单难度，实际清单以启动校验后的配置为准；实际游戏识别与对齐仍需对应地图验收。正式素材放 assets/maps/，merged 预览不参与发布。
 - minimum_scale 是 2560×1440 参考画面的截图到源图比例，运行时使用截图当时游戏客户区的物理像素尺寸换算，不读取桌面分辨率；GUI 随截图传递客户区宽高，离线回放使用 --capture-client-size（默认参考尺寸 2560 1440）。离线尺度工具输出参考分辨率与候选，人工核对后导入；不得接入实时连续尺度搜索。
 - layout_minimum_scales 可省略或为空，使用 layout_XX 为键、有限正数为值；未提供素材的布局覆盖保留为备用，运行时只应用当前已发布布局的覆盖。未覆盖布局沿用 minimum_scale。启动同步保留人工覆盖，运行时为全部楼层、底图与路线解析相同有效尺度；只编辑 scale_config.json，资源清单不重复保存数值；覆盖变更后重启及增量更新识别特征。
 
@@ -87,4 +87,4 @@
 
 - 2.0默认截图延迟30ms，默认自动选择布局；下一局Num0，紫箱加减Num1／Num2，金箱Num4／Num5，红箱Num7／Num8，均为小键盘。已有合法个人偏好保留，新增快捷键冲突时另选可用键。金／紫／红箱计数共用撤销和换局清零，退出后不保存。显示路线、两种透明度及参考图总开关集中设置页；reference_enabled默认true，关闭时拦住H／J、自动展示、加载和迟到结果，保留投影独立状态。
 
-本目录以 E 盘现有资源为准：磷光症保留 b1～b4，噩梦「小宸全图路线」覆盖 layout_01～layout_15；个人设置沿用 runtime/settings.json，新默认只补缺省字段。
+本目录以 E 盘现有资源为准：磷光症保留 b1～b4，噩梦「小宸全图路线图」覆盖 layout_01～layout_20；个人设置沿用 runtime/settings.json，新默认只补缺省字段。

@@ -770,7 +770,8 @@ def test_preconfigured_new_difficulty_keeps_its_default_and_override(package):
     assert profile.minimum_scale_for_layout('layout_01') == 1.6
     assert profile.minimum_scale_for_layout('layout_02') == 2.0
     assert path.read_bytes() == raw
-    assert 'minimum_scale' not in json.loads((root/sync.CATALOG_PATH).read_text())['maps'][0]['difficulties'][1]
+    saved_catalog = json.loads((root/sync.CATALOG_PATH).read_text(encoding='utf-8'))
+    assert 'minimum_scale' not in saved_catalog['maps'][0]['difficulties'][1]
 
 
 def test_missing_existing_scale_is_not_replaced_with_default(package):
